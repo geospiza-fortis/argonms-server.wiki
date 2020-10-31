@@ -1,0 +1,1 @@
+Welcome to the wiki for my fork of argonms. I am looking to host a small v62 server to better understand how server emulators work. I chose this over similar servers like [HeavenMS](https://github.com/ronancpl/HeavenMS) because frankly, there's a lot of new features in new versions of the game that I don't have first experience with.
